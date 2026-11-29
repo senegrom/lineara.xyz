@@ -11114,19 +11114,25 @@
     "names": [
         "HT97b"
     ],
-    "parsedInscription": "𐘞𐘽",
+    "parsedInscription": "𐘞𐙸𐝃",
     "scribe": "HT Scribe 7",
     "site": "Haghia Triada",
     "support": "Tablet",
     "transcription": "𐘞𐙸𐝃",
     "translatedWords": [
-        "SA-RA₂"
+        "SA",
+        "*332",
+        "¹⁄₄"
     ],
     "transliteratedWords": [
-        "SA-RA₂"
+        "SA",
+        "*332",
+        "¹⁄₄"
     ],
     "words": [
-        "𐘞𐘽"
+        "𐘞",
+        "𐙸",
+        "𐝃"
     ]
 }],
 ["HT98a",{
@@ -16844,16 +16850,16 @@
     "names": [
         "HT154."
     ],
-    "parsedInscription": "𐛀𐄁\n𐘠𐝫\n𐝫𐄙\n𐝫𐄍𐝫\n𐝫𐄓𐝫\n𐘸𐝫\n𐝫",
+    "parsedInscription": "𐛀𐄁\n𐘐𐝫\n𐝫𐄙\n𐝫𐄍𐝫\n𐝫𐄓𐝫\n𐘸𐝫\n𐝫",
     "scribe": "",
     "site": "Haghia Triada",
     "support": "Tablet",
-    "transcription": "𐛀𐄁𐘠𐝫𐄙𐝫\n𐝫𐄍𐝫𐄓𐝫\n𐘸𐝫\n𐝫",
+    "transcription": "𐛀𐄁𐘐𐝫𐄙𐝫\n𐝫𐄍𐝫𐄓𐝫\n𐘸𐝫\n𐝫",
     "translatedWords": [
         "*516",
         "𐄁",
         "\n",
-        "TI",
+        "*21F",
         "\n",
         "100",
         "\n",
@@ -16869,7 +16875,7 @@
         "*516",
         "𐄁",
         "\n",
-        "TI",
+        "*21F",
         "\n",
         "100",
         "\n",
@@ -16885,7 +16891,7 @@
         "𐛀",
         "𐄁",
         "\n",
-        "𐘠𐝫",
+        "𐘐𐝫",
         "\n",
         "𐝫𐄙",
         "\n",
@@ -71262,25 +71268,34 @@
     "names": [
         "PKZa27"
     ],
-    "parsedInscription": "𐘱𐘞𐘞𐘴𐘋\n𐘉𐘅𐘾𐘅𐘤",
+    "parsedInscription": "𐝫𐄁𐘱𐘞𐘞𐘴𐘋𐄁\n𐘉𐘅𐘾𐝫",
     "scribe": "",
     "site": "Palaikastro",
     "support": "Stone vessel",
-    "transcription": "𐘱𐘞𐘞𐘴𐘋\n𐘉𐘅𐘾𐘅𐘤",
+    "transcription": "𐝫𐄁𐘱𐘞𐘞𐘴𐘋𐄁\n𐘉𐘅𐘾𐝫",
     "translatedWords": [
+        "𐝫",
+        "𐄁",
         "this dedication",
+        "𐄁",
         "\n",
-        "requesting"
+        "U-NA-KA"
     ],
     "transliteratedWords": [
+        "𐝫",
+        "𐄁",
         "JA-SA-SA-RA-ME",
+        "𐄁",
         "\n",
-        "U-NA-KA-NA-SI"
+        "U-NA-KA"
     ],
     "words": [
+        "𐝫",
+        "𐄁",
         "𐘱𐘞𐘞𐘴𐘋",
+        "𐄁",
         "\n",
-        "𐘉𐘅𐘾𐘅𐘤"
+        "𐘉𐘅𐘾𐝫"
     ]
 }],
 ["HTZf(HM767)",{
@@ -71383,31 +71398,34 @@
     "names": [
         "LACHZa1"
     ],
-    "parsedInscription": "𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
+    "parsedInscription": "𐝫𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
     "scribe": "",
     "site": "Larani",
     "support": "Stone vessel",
-    "transcription": "𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
+    "transcription": "𐝫𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
     "translatedWords": [
-        "liquid?",
+        "MI",
         "𐄁",
         "RI-DA-U",
         "𐄁",
-        "SE-JE"
+        "SE",
+        "³⁄₄"
     ],
     "transliteratedWords": [
         "MI",
         "𐄁",
         "RI-DA-U",
         "𐄁",
-        "SE-JE"
+        "SE",
+        "³⁄₄"
     ],
     "words": [
-        "𐘻",
+        "𐝫𐘻",
         "𐄁",
         "𐘭𐘀𐘉",
         "𐄁",
-        "𐘈𐝕"
+        "𐘈",
+        "𐝕"
     ]
 }],
 ["PH54",{

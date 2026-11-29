@@ -49063,12 +49063,22 @@ const coordinates =
             }
         },
         {
-            "word": "0",
-            "ideogram": "RA₂",
+            "word": "1",
+            "ideogram": "*332",
             "coords": {
                 "x": 251,
                 "y": 118,
-                "width": 109,
+                "width": 59,
+                "height": 123
+            }
+        },
+        {
+            "word": "2",
+            "ideogram": "¹⁄₄",
+            "coords": {
+                "x": 310,
+                "y": 118,
+                "width": 50,
                 "height": 123
             }
         }
@@ -49085,12 +49095,22 @@ const coordinates =
             }
         },
         {
-            "word": "0",
-            "ideogram": "RA₂",
+            "word": "1",
+            "ideogram": "*332",
             "coords": {
                 "x": 197,
                 "y": 50,
-                "width": 102,
+                "width": 53,
+                "height": 115
+            }
+        },
+        {
+            "word": "2",
+            "ideogram": "¹⁄₄",
+            "coords": {
+                "x": 250,
+                "y": 50,
+                "width": 49,
                 "height": 115
             }
         }
@@ -165899,6 +165919,11 @@ const coordinates =
     "PKZa27-Inscription": [
         {
             "word": "0",
+            "ideogram": "*900",
+            "coords": {}
+        },
+        {
+            "word": "1",
             "ideogram": "JA",
             "coords": {
                 "x": 157,
@@ -165908,7 +165933,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "SA",
             "coords": {
                 "x": 162,
@@ -165918,7 +165943,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "SA",
             "coords": {
                 "x": 183,
@@ -165928,7 +165953,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "RA",
             "coords": {
                 "x": 384,
@@ -165938,7 +165963,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "ME",
             "coords": {
                 "x": 546,
@@ -165948,7 +165973,12 @@ const coordinates =
             }
         },
         {
-            "word": "1",
+            "word": "2",
+            "ideogram": "*900",
+            "coords": {}
+        },
+        {
+            "word": "3",
             "ideogram": "U",
             "coords": {
                 "x": 744,
@@ -165958,7 +165988,7 @@ const coordinates =
             }
         },
         {
-            "word": "1",
+            "word": "3",
             "ideogram": "NA",
             "coords": {
                 "x": 825,
@@ -165968,7 +165998,7 @@ const coordinates =
             }
         },
         {
-            "word": "1",
+            "word": "3",
             "ideogram": "KA",
             "coords": {
                 "x": 969,
@@ -165976,31 +166006,16 @@ const coordinates =
                 "width": 129,
                 "height": 158
             }
-        },
-        {
-            "word": "1",
-            "ideogram": "NA",
-            "coords": {
-                "x": 1107,
-                "y": 346,
-                "width": 88,
-                "height": 158
-            }
-        },
-        {
-            "word": "1",
-            "ideogram": "SI",
-            "coords": {
-                "x": 1198,
-                "y": 343,
-                "width": 89,
-                "height": 168
-            }
         }
     ],
     "PKZa27-Facsimile": [
         {
             "word": "0",
+            "ideogram": "*900",
+            "coords": {}
+        },
+        {
+            "word": "1",
             "ideogram": "JA",
             "coords": {
                 "x": 144,
@@ -166010,7 +166025,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "SA",
             "coords": {
                 "x": 166,
@@ -166020,7 +166035,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "SA",
             "coords": {
                 "x": 177,
@@ -166030,7 +166045,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "RA",
             "coords": {
                 "x": 388,
@@ -166040,7 +166055,7 @@ const coordinates =
             }
         },
         {
-            "word": "0",
+            "word": "1",
             "ideogram": "ME",
             "coords": {
                 "x": 541,
@@ -166050,7 +166065,12 @@ const coordinates =
             }
         },
         {
-            "word": "1",
+            "word": "2",
+            "ideogram": "*900",
+            "coords": {}
+        },
+        {
+            "word": "3",
             "ideogram": "U",
             "coords": {
                 "x": 736,
@@ -166060,7 +166080,7 @@ const coordinates =
             }
         },
         {
-            "word": "1",
+            "word": "3",
             "ideogram": "NA",
             "coords": {
                 "x": 847,
@@ -166070,33 +166090,13 @@ const coordinates =
             }
         },
         {
-            "word": "1",
+            "word": "3",
             "ideogram": "KA",
             "coords": {
                 "x": 964,
                 "y": 412,
                 "width": 108,
                 "height": 132
-            }
-        },
-        {
-            "word": "1",
-            "ideogram": "NA",
-            "coords": {
-                "x": 1099,
-                "y": 411,
-                "width": 83,
-                "height": 117
-            }
-        },
-        {
-            "word": "1",
-            "ideogram": "SI",
-            "coords": {
-                "x": 1197,
-                "y": 426,
-                "width": 70,
-                "height": 112
             }
         }
     ],
@@ -166290,7 +166290,7 @@ const coordinates =
             }
         },
         {
-            "word": "4",
+            "word": "5",
             "ideogram": "³⁄₄",
             "coords": {
                 "x": 26,
@@ -166362,7 +166362,7 @@ const coordinates =
             }
         },
         {
-            "word": "4",
+            "word": "5",
             "ideogram": "³⁄₄",
             "coords": {
                 "x": 60,

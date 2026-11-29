@@ -21700,13 +21700,32 @@ var wordAnnotations =
             {
                 "tags": [
                     "word",
+                    "Haghia Triada",
+                    "Arkhalkhori",
+                    "word or logoram",
+                    "head word"
+                ],
+                "transliteratedWord": "SA",
+                "word": "𐘞"
+            },
+            {
+                "tags": [
+                    "logogram",
                     "Unique to find site, occurs repeatedly",
                     "word or logoram",
-                    "place name",
+                    "assigned number"
+                ],
+                "transliteratedWord": "*332",
+                "word": "𐙸"
+            },
+            {
+                "tags": [
+                    "number",
+                    "fraction",
                     "head word elsewhere"
                 ],
-                "transliteratedWord": "SA-RA₂",
-                "word": "𐘞𐘽"
+                "transliteratedWord": "¹⁄₄",
+                "word": "𐝃"
             }
         ]
     },
@@ -32854,14 +32873,13 @@ var wordAnnotations =
             {
                 "tags": [
                     "lacuna at end",
-                    "logogram",
-                    "transaction sign",
-                    "Appears at 6 find sites",
-                    "word or logoram",
+                    "commodity",
+                    "Haghia Triada",
+                    "Phaistos",
                     "head word elsewhere"
                 ],
-                "transliteratedWord": "TI",
-                "word": "𐘠𐝫"
+                "transliteratedWord": "*21F",
+                "word": "𐘐𐝫"
             },
             {
                 "tags": [],
@@ -79673,14 +79691,36 @@ var wordAnnotations =
         "tagsForWords": [
             {
                 "tags": [
+                    "lacuna",
+                    "lacuna at start",
+                    "lacuna at end"
+                ],
+                "transliteratedWord": "𐝫",
+                "word": "𐝫"
+            },
+            {
+                "tags": [
+                    "word separator"
+                ],
+                "transliteratedWord": "𐄁",
+                "word": "𐄁"
+            },
+            {
+                "tags": [
                     "word",
                     "Appears at 5 find sites",
                     "word or logoram",
-                    "head word",
-                    "recurring head word"
+                    "head word elsewhere"
                 ],
                 "transliteratedWord": "JA-SA-SA-RA-ME",
                 "word": "𐘱𐘞𐘞𐘴𐘋"
+            },
+            {
+                "tags": [
+                    "word separator"
+                ],
+                "transliteratedWord": "𐄁",
+                "word": "𐄁"
             },
             {
                 "tags": [],
@@ -79689,12 +79729,13 @@ var wordAnnotations =
             },
             {
                 "tags": [
+                    "lacuna at end",
                     "word",
-                    "Appears at 3 find sites",
+                    "Unique to find site, occurs repeatedly",
                     "word or logoram"
                 ],
-                "transliteratedWord": "U-NA-KA-NA-SI",
-                "word": "𐘉𐘅𐘾𐘅𐘤"
+                "transliteratedWord": "U-NA-KA",
+                "word": "𐘉𐘅𐘾𐝫"
             }
         ]
     },
@@ -79746,14 +79787,14 @@ var wordAnnotations =
         "tagsForWords": [
             {
                 "tags": [
+                    "lacuna at start",
                     "logogram",
                     "commodity",
                     "Appears at 5 find sites",
-                    "word or logoram",
-                    "head word"
+                    "word or logoram"
                 ],
                 "transliteratedWord": "MI",
-                "word": "𐘻"
+                "word": "𐝫𐘻"
             },
             {
                 "tags": [
@@ -79781,11 +79822,20 @@ var wordAnnotations =
             {
                 "tags": [
                     "word",
-                    "Only instance of word",
-                    "word or logoram"
+                    "Appears at 4 find sites",
+                    "word or logoram",
+                    "assigned number"
                 ],
-                "transliteratedWord": "SE-JE",
-                "word": "𐘈𐝕"
+                "transliteratedWord": "SE",
+                "word": "𐘈"
+            },
+            {
+                "tags": [
+                    "number",
+                    "fraction"
+                ],
+                "transliteratedWord": "³⁄₄",
+                "word": "𐝕"
             }
         ]
     },

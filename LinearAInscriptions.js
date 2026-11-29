@@ -11134,19 +11134,25 @@ var inscriptions = new Map([
     "names": [
         "HT97b"
     ],
-    "parsedInscription": "𐘞𐘽",
+    "parsedInscription": "𐘞𐙸𐝃",
     "scribe": "HT Scribe 7",
     "site": "Haghia Triada",
     "support": "Tablet",
     "transcription": "𐘞𐙸𐝃",
     "translatedWords": [
-        "SA-RA₂"
+        "SA",
+        "*332",
+        "¹⁄₄"
     ],
     "transliteratedWords": [
-        "SA-RA₂"
+        "SA",
+        "*332",
+        "¹⁄₄"
     ],
     "words": [
-        "𐘞𐘽"
+        "𐘞",
+        "𐙸",
+        "𐝃"
     ]
 }],
 ["HT98a",{
@@ -16867,16 +16873,16 @@ var inscriptions = new Map([
     "names": [
         "HT154."
     ],
-    "parsedInscription": "𐛀𐄁\n𐘠𐝫\n𐝫𐄙\n𐝫𐄍𐝫\n𐝫𐄓𐝫\n𐘸𐝫\n𐝫",
+    "parsedInscription": "𐛀𐄁\n𐘐𐝫\n𐝫𐄙\n𐝫𐄍𐝫\n𐝫𐄓𐝫\n𐘸𐝫\n𐝫",
     "scribe": "",
     "site": "Haghia Triada",
     "support": "Tablet",
-    "transcription": "𐛀𐄁𐘠𐝫𐄙𐝫\n𐝫𐄍𐝫𐄓𐝫\n𐘸𐝫\n𐝫",
+    "transcription": "𐛀𐄁𐘐𐝫𐄙𐝫\n𐝫𐄍𐝫𐄓𐝫\n𐘸𐝫\n𐝫",
     "translatedWords": [
         "*516",
         "𐄁",
         "\n",
-        "TI",
+        "*21F",
         "\n",
         "100",
         "\n",
@@ -16892,7 +16898,7 @@ var inscriptions = new Map([
         "*516",
         "𐄁",
         "\n",
-        "TI",
+        "*21F",
         "\n",
         "100",
         "\n",
@@ -16908,7 +16914,7 @@ var inscriptions = new Map([
         "𐛀",
         "𐄁",
         "\n",
-        "𐘠𐝫",
+        "𐘐𐝫",
         "\n",
         "𐝫𐄙",
         "\n",
@@ -71352,25 +71358,34 @@ var inscriptions = new Map([
     "names": [
         "PKZa27"
     ],
-    "parsedInscription": "𐘱𐘞𐘞𐘴𐘋\n𐘉𐘅𐘾𐘅𐘤",
+    "parsedInscription": "𐝫𐄁𐘱𐘞𐘞𐘴𐘋𐄁\n𐘉𐘅𐘾𐝫",
     "scribe": "",
     "site": "Palaikastro",
     "support": "Stone vessel",
-    "transcription": "𐘱𐘞𐘞𐘴𐘋\n𐘉𐘅𐘾𐘅𐘤",
+    "transcription": "𐝫𐄁𐘱𐘞𐘞𐘴𐘋𐄁\n𐘉𐘅𐘾𐝫",
     "translatedWords": [
+        "𐝫",
+        "𐄁",
         "this dedication",
+        "𐄁",
         "\n",
-        "requesting"
+        "U-NA-KA"
     ],
     "transliteratedWords": [
+        "𐝫",
+        "𐄁",
         "JA-SA-SA-RA-ME",
+        "𐄁",
         "\n",
-        "U-NA-KA-NA-SI"
+        "U-NA-KA"
     ],
     "words": [
+        "𐝫",
+        "𐄁",
         "𐘱𐘞𐘞𐘴𐘋",
+        "𐄁",
         "\n",
-        "𐘉𐘅𐘾𐘅𐘤"
+        "𐘉𐘅𐘾𐝫"
     ]
 }],
 ["HTZf(HM767)",{
@@ -71473,31 +71488,34 @@ var inscriptions = new Map([
     "names": [
         "LACHZa1"
     ],
-    "parsedInscription": "𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
+    "parsedInscription": "𐝫𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
     "scribe": "",
     "site": "Larani",
     "support": "Stone vessel",
-    "transcription": "𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
+    "transcription": "𐝫𐘻𐄁𐘭𐘀𐘉𐄁𐘈𐝕",
     "translatedWords": [
-        "liquid?",
+        "MI",
         "𐄁",
         "RI-DA-U",
         "𐄁",
-        "SE-JE"
+        "SE",
+        "³⁄₄"
     ],
     "transliteratedWords": [
         "MI",
         "𐄁",
         "RI-DA-U",
         "𐄁",
-        "SE-JE"
+        "SE",
+        "³⁄₄"
     ],
     "words": [
-        "𐘻",
+        "𐝫𐘻",
         "𐄁",
         "𐘭𐘀𐘉",
         "𐄁",
-        "𐘈𐝕"
+        "𐘈",
+        "𐝕"
     ]
 }],
 ["PH54",{
@@ -76171,8 +76189,8 @@ var sequences = new Map([
 var wordsInCorpus = new Map([
 ["𐘹𐘢𐘳",1],
 ["𐘄𐘰𐘆",1],
-["", 2738],
-["𐄁", 403],
+["", 2739],
+["𐄁", 405],
 ["𐄇", 310],
 ["𐙕", 238],
 ["𐙂", 169],
@@ -76190,7 +76208,7 @@ var wordsInCorpus = new Map([
 ["𐘃", 59],
 ["𐙍", 58],
 ["𐄌", 57],
-["𐝃", 56],
+["𐝃", 57],
 ["—", 56],
 ["𐙗", 53],
 ["𐘼", 47],
@@ -76200,7 +76218,7 @@ var wordsInCorpus = new Map([
 ["𐄍", 32],
 ["𐙇", 31],
 ["𐘳", 30],
-["𐝕", 27],
+["𐝕", 28],
 ["𐝇", 26],
 ["𐙘", 26],
 ["𐄎", 25],
@@ -76213,17 +76231,17 @@ var wordsInCorpus = new Map([
 ["𐘇", 21],
 ["𐄒", 21],
 ["𐜓", 20],
-["𐘞𐘽", 20],
+["𐘞𐘽", 19],
 ["𐜗", 19],
 ["𐛭", 19],
 ["𐄐𐄋", 18],
 ["𐘸", 17],
 ["𐘆", 17],
 ["𐘵", 17],
+["𐘐", 17],
 ["𐘙", 16],
 ["𐘸𐘁", 16],
 ["𐄐𐄈", 16],
-["𐘐", 16],
 ["𐄓", 15],
 ["𐚫", 15],
 ["𐘂", 15],
@@ -76243,7 +76261,6 @@ var wordsInCorpus = new Map([
 ["𐘹", 11],
 ["𐘇𐘳𐘚𐙕𐘮𐘱", 11],
 ["𐘅", 11],
-["𐘠", 11],
 ["𐚻", 11],
 ["𐘗", 10],
 ["𐄐𐄍", 10],
@@ -76252,6 +76269,7 @@ var wordsInCorpus = new Map([
 ["𐄐𐄇", 10],
 ["𐜈", 10],
 ["𐘲", 10],
+["𐘠", 10],
 ["𐘀", 9],
 ["𐙓", 9],
 ["𐘇𐘬", 9],
@@ -76282,7 +76300,9 @@ var wordsInCorpus = new Map([
 ["𐙚", 7],
 ["𐜩", 7],
 ["𐘑", 7],
-["𐘉𐘅𐘾𐘅𐘤", 7],
+["𐘞", 7],
+["𐘈", 7],
+["𐘉𐘅𐘾𐘅𐘤", 6],
 ["𐙁𐘆", 6],
 ["𐙛", 6],
 ["𐘾𐘂", 6],
@@ -76292,8 +76312,6 @@ var wordsInCorpus = new Map([
 ["𐘆𐘅𐘉", 6],
 ["𐘮", 6],
 ["𐚹", 6],
-["𐘞", 6],
-["𐘈", 6],
 ["𐘞𐘘", 6],
 ["𐘤𐘾", 6],
 ["𐘚𐘢𐘅𐙁", 6],
@@ -76577,6 +76595,8 @@ var wordsInCorpus = new Map([
 ["𐛻", 2],
 ["𐄒𐄋", 2],
 ["𐘇𐘴", 2],
+["𐙸", 2],
+["𐘉𐘅𐘾", 2],
 ["𐄙𐄘𐄍", 1],
 ["𐙀𐘲", 1],
 ["𐘆𐘆𐘍𐘥", 1],
@@ -76854,7 +76874,6 @@ var wordsInCorpus = new Map([
 ["𐄚𐄒𐄊", 1],
 ["𐄚𐄒𐄋", 1],
 ["𐄗𐄌", 1],
-["𐙸", 1],
 ["𐛶", 1],
 ["𐘆𐘅𐘁", 1],
 ["𐘬𐘲𐘝", 1],
@@ -77289,7 +77308,6 @@ var wordsInCorpus = new Map([
 ["𐘱𐘞𐘞", 1],
 ["𐘱𐘆𐘸𐘃𐘃𐘬𐘜𐘙", 1],
 ["𐘄𐘞", 1],
-["𐘉𐘅𐘾", 1],
 ["𐘇𐘰𐘆", 1],
 ["𐘈𐘤𐘳", 1],
 ["𐘸𐘳𐘝𐘃", 1],
@@ -77503,7 +77521,6 @@ var wordsInCorpus = new Map([
 ["𐘠𐙁", 1],
 ["𐄚𐄐𐄍", 1],
 ["𐘭𐘀𐘉", 1],
-["𐘈𐝕", 1],
 ["𐘚𐘞𐘭𐘥", 1],
 ["𐘜𐘙", 1],
 ["𐘀𐘨𐙂", 1],
