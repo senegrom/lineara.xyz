@@ -129381,22 +129381,12 @@ const coordinates =
         },
         {
             "word": "1",
-            "ideogram": "PI",
+            "ideogram": "VIR+[?]",
             "coords": {
                 "x": 177,
                 "y": 83,
                 "width": 60,
                 "height": 98
-            }
-        },
-        {
-            "word": "2",
-            "ideogram": "1",
-            "coords": {
-                "x": 222,
-                "y": 52,
-                "width": 31,
-                "height": 73
             }
         }
     ],
@@ -165385,7 +165375,7 @@ const coordinates =
     "THEZb15-Inscription": [
         {
             "word": "0",
-            "ideogram": "RE",
+            "ideogram": "SE",
             "coords": {
                 "x": 328,
                 "y": 196,
@@ -165395,7 +165385,7 @@ const coordinates =
         },
         {
             "word": "0",
-            "ideogram": "SA",
+            "ideogram": "*332",
             "coords": {
                 "x": 574,
                 "y": 205,
@@ -165417,7 +165407,7 @@ const coordinates =
     "THEZb15-Facsimile": [
         {
             "word": "0",
-            "ideogram": "RE",
+            "ideogram": "SE",
             "coords": {
                 "x": 143,
                 "y": 90,
@@ -165427,7 +165417,7 @@ const coordinates =
         },
         {
             "word": "0",
-            "ideogram": "SA",
+            "ideogram": "*332",
             "coords": {
                 "x": 292,
                 "y": 91,

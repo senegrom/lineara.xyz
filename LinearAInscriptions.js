@@ -59457,28 +59457,28 @@ var inscriptions = new Map([
     "names": [
         "PEZb7"
     ],
-    "parsedInscription": "𐝫𐘇\n𐘱𐘮𐘢𐄇",
+    "parsedInscription": "𐝫𐘇\n𐘱𐘮𐙇𐝫",
     "scribe": "",
     "site": "Petras",
     "support": "Clay vessel",
-    "transcription": "𐝫𐘇\n𐘱𐘮𐘢𐄇",
+    "transcription": "𐝫𐘇\n𐘱𐘮𐙇𐝫",
     "translatedWords": [
         "A",
         "\n",
-        "JA-WA-PI",
-        "1"
+        "JA-WA-VIR+[?]",
+        "[?]"
     ],
     "transliteratedWords": [
         "A",
         "\n",
-        "JA-WA-PI",
-        "1"
+        "JA-WA-VIR+[?]",
+        "[?]"
     ],
     "words": [
         "𐝫𐘇",
         "\n",
-        "𐘱𐘮𐘢",
-        "𐄇"
+        "𐘱𐘮𐙇",
+        "𐝫"
     ]
 }],
 ["PEZb8",{
@@ -59603,37 +59603,49 @@ var inscriptions = new Map([
         "PE6",
         "PE<6>"
     ],
-    "parsedInscription": "𐘚𐘅𐝫𐘃\n—\n𐘳𐘅𐙁𐘧\n—",
+    "parsedInscription": "𐘚𐘅𐝫𐘃𐄁\n—\n𐘳𐘅𐙁𐘧𐄁\n—\n𐝫",
     "scribe": "",
     "site": "Petras",
     "support": "Stone object",
-    "transcription": "𐘚𐘅𐝫𐘃\n—\n𐘳𐘅𐙁𐘧\n—",
+    "transcription": "𐘚𐘅𐝫𐘃𐄁\n—\n𐘳𐘅𐙁𐘧𐄁\n—\n𐝫",
     "translatedWords": [
         "I-NA-[?]-TE",
+        "𐄁",
         "\n",
         "—",
         "\n",
         "TA-NA-MA-JE",
+        "𐄁",
         "\n",
-        "—"
+        "—",
+        "\n",
+        "𐝫"
     ],
     "transliteratedWords": [
         "I-NA-[?]-TE",
+        "𐄁",
         "\n",
         "—",
         "\n",
         "TA-NA-MA-JE",
+        "𐄁",
         "\n",
-        "—"
+        "—",
+        "\n",
+        "𐝫"
     ],
     "words": [
         "𐘚𐘅𐝫𐘃",
+        "𐄁",
         "\n",
         "—",
         "\n",
         "𐘳𐘅𐙁𐘧",
+        "𐄁",
         "\n",
-        "—"
+        "—",
+        "\n",
+        "𐝫"
     ]
 }],
 ["PETSWc",{
@@ -64897,7 +64909,7 @@ var inscriptions = new Map([
     "support": "Clay vessel",
     "transcription": "𐘧",
     "translatedWords": [
-        "3/4"
+        "JE"
     ],
     "transliteratedWords": [
         "JE"
@@ -71017,21 +71029,21 @@ var inscriptions = new Map([
         "THEZb15",
         "THEZb14"
     ],
-    "parsedInscription": "𐘙𐘞𐄈",
+    "parsedInscription": "𐘈𐙸𐄈",
     "scribe": "",
     "site": "Thera",
     "support": "Clay vessel",
-    "transcription": "𐘙𐘞𐄈",
+    "transcription": "𐘈𐙸𐄈",
     "translatedWords": [
-        "RE-SA",
+        "SE-*332",
         "2"
     ],
     "transliteratedWords": [
-        "RE-SA",
+        "SE-*332",
         "2"
     ],
     "words": [
-        "𐘙𐘞",
+        "𐘈𐙸",
         "𐄈"
     ]
 }],
@@ -71298,19 +71310,19 @@ var inscriptions = new Map([
     "names": [
         "DRAZg1"
     ],
-    "parsedInscription": "𐘀𐘬𐙕𐝫",
+    "parsedInscription": "𐘀𐘬𐙕𐝫𐝫",
     "scribe": "",
     "site": "",
     "support": "Stone object",
-    "transcription": "𐘀𐘬𐙕𐝫",
+    "transcription": "𐘀𐘬𐙕𐝫𐝫",
     "translatedWords": [
-        "DA-DU-*301"
+        "DA-DU-*301-[?]-[?]"
     ],
     "transliteratedWords": [
-        "DA-DU-*301"
+        "DA-DU-*301-[?]-[?]"
     ],
     "words": [
-        "𐘀𐘬𐙕𐝫"
+        "𐘀𐘬𐙕𐝫𐝫"
     ]
 }],
 ["INZb1",{
@@ -76189,9 +76201,9 @@ var sequences = new Map([
 var wordsInCorpus = new Map([
 ["𐘹𐘢𐘳",1],
 ["𐘄𐘰𐘆",1],
-["", 2739],
-["𐄁", 405],
-["𐄇", 310],
+["", 2741],
+["𐄁", 407],
+["𐄇", 309],
 ["𐙕", 238],
 ["𐙂", 169],
 ["𐘾", 169],
@@ -77213,7 +77225,6 @@ var wordsInCorpus = new Map([
 ["𐙖𐙛", 1],
 ["𐘇𐘯", 1],
 ["𐘇𐘾𐘴𐘸𐘳𐘅𐘤𐘱𐘈𐙇𐘍", 1],
-["𐘱𐘮𐘢", 1],
 ["𐘳𐘅𐙁𐘧", 1],
 ["𐘆𐘴𐘆𐘅", 1],
 ["𐝄𐝇", 1],
@@ -77513,7 +77524,6 @@ var wordsInCorpus = new Map([
 ["𐝬", 1],
 ["𐘰𐘜", 1],
 ["𐘙𐙅", 1],
-["𐘙𐘞", 1],
 ["𐙖𐘱", 1],
 ["𐙖𐘳", 1],
 ["𐘇𐘳𐘅𐘧", 1],
@@ -77565,6 +77575,8 @@ var wordsInCorpus = new Map([
 ["𐘇𐘗", 1],
 ["𐘚𐘤", 1],
 ["𐚞", 1],
+["𐘱𐘮𐙇", 1],
+["𐘈𐙸", 1],
 ]);
 var ligatures = new Map([
 ["𐚳", ['𐘀', '𐘁']],

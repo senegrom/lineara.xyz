@@ -64022,20 +64022,19 @@ var wordAnnotations =
                 "tags": [
                     "word",
                     "Only instance of word",
-                    "word or logoram",
-                    "assigned number",
-                    "place name"
+                    "word or logoram"
                 ],
-                "transliteratedWord": "JA-WA-PI",
-                "word": "𐘱𐘮𐘢"
+                "transliteratedWord": "JA-WA-VIR+[?]",
+                "word": "𐘱𐘮𐙇"
             },
             {
                 "tags": [
-                    "'one'",
-                    "number"
+                    "lacuna",
+                    "lacuna at start",
+                    "lacuna at end"
                 ],
-                "transliteratedWord": "1",
-                "word": "𐄇"
+                "transliteratedWord": "[?]",
+                "word": "𐝫"
             }
         ]
     },
@@ -64148,6 +64147,13 @@ var wordAnnotations =
                 "word": "𐘚𐘅𐝫𐘃"
             },
             {
+                "tags": [
+                    "word separator"
+                ],
+                "transliteratedWord": "𐄁",
+                "word": "𐄁"
+            },
+            {
                 "tags": [],
                 "transliteratedWord": "\n",
                 "word": "\n"
@@ -64174,6 +64180,13 @@ var wordAnnotations =
                 "word": "𐘳𐘅𐙁𐘧"
             },
             {
+                "tags": [
+                    "word separator"
+                ],
+                "transliteratedWord": "𐄁",
+                "word": "𐄁"
+            },
+            {
                 "tags": [],
                 "transliteratedWord": "\n",
                 "word": "\n"
@@ -64184,6 +64197,20 @@ var wordAnnotations =
                 ],
                 "transliteratedWord": "—",
                 "word": "—"
+            },
+            {
+                "tags": [],
+                "transliteratedWord": "\n",
+                "word": "\n"
+            },
+            {
+                "tags": [
+                    "lacuna",
+                    "lacuna at start",
+                    "lacuna at end"
+                ],
+                "transliteratedWord": "𐝫",
+                "word": "𐝫"
             }
         ]
     },
@@ -79428,8 +79455,8 @@ var wordAnnotations =
                     "place name",
                     "head word"
                 ],
-                "transliteratedWord": "RE-SA",
-                "word": "𐘙𐘞"
+                "transliteratedWord": "SE-*332",
+                "word": "𐘈𐙸"
             },
             {
                 "tags": [
@@ -79665,8 +79692,8 @@ var wordAnnotations =
                     "Only instance of word",
                     "word or logoram"
                 ],
-                "transliteratedWord": "DA-DU-*301",
-                "word": "𐘀𐘬𐙕𐝫"
+                "transliteratedWord": "DA-DU-*301-[?]-[?]",
+                "word": "𐘀𐘬𐙕𐝫𐝫"
             }
         ]
     },
