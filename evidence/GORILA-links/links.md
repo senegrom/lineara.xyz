@@ -301,7 +301,7 @@ Each record's `imageRightsURL` should open a page of the record's own GORILA ent
 | THEZb1 | IV PDF 143 | section title '9. THERA' | IV PDF 144 | IV p. 101 | 0.97 |  |
 | THEZb2 | IV PDF 144 | the page of THE Zb 1 | IV PDF 145 | IV p. 102 | 0.98 |  |
 | THEZb3 | IV PDF 145 | the page of THE Zb 2 | IV PDF 146 | IV p. 103 | 0.99 |  |
-| THEZb5 | IV PDF 145 | the page of THE Zb 2 | IV PDF 146 | IV p. 103 | – | THE Zb 5's entry (transcription only; GORILA prints no photo or drawing of it) is on p. 103 (PDF 146), under THE Zb 3; the site's photo of THE Zb 5 is not from GORILA |
+| THEZb5 | IV PDF 145 | the page of THE Zb 2 | IV PDF 146 | – | – | Wrong: GORILA does not hold THE Zb 5, the jug inv. no. 1110 (Younger's THE Zb 6). IV p. 103 (PDF 146) is the page of THE Zb 3 alone, and GORILA IV has THE Zb 1 to 4 (A. Michailidou, 'Indications of literacy in Bronze Age Thera', Minos 35–36, 2000–2001, p. 7 and n. 4). The site's photo of THE Zb 5 is not from GORILA. This row first said that the entry was on p. 103 under THE Zb 3; the link that the sixth commit sets is wrong, as was master's (p. 102, THE Zb 2), and no page of GORILA would be right; no commit of this pull request corrects it |
 | THEZb4 | IV PDF 146 | the page of THE Zb 3 | IV PDF 147 | IV p. 104 | 0.99 |  |
 | TRAZb1 | IV PDF 149 | section title '10. TRAOSTALOS' | IV PDF 150 | IV p. 107 | 0.95 |  |
 | TYZb4 | IV PDF 151 | section title '11. TYLISSOS' | IV PDF 152 | IV p. 109 | 0.98 |  |
