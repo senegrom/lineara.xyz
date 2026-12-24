@@ -12,7 +12,7 @@ This document accompanies a pull request to [mwenge/lineara.xyz](https://github.
 - In the figures of section 12, "before (PR head, b91dffd)" is the pull request with its first thirteen commits, as now pushed.
 - In section 13, "before this commit" (c8607d6) is the pull request with its first fourteen commits, as now pushed, and "the pull request" means the pull request up to this commit; commits 16 to 23 re-align the Transactions entries of 17 more records ([their evidence](https://github.com/senegrom/lineara.xyz/blob/lost-signs-evidence/EVIDENCE.md#transactions)). Positions, areas and entries count from 0.
 
-**Image credits.** GORILA crops are © École française d'Athènes. Most of the site's own pictures are crops of GORILA plates (© École française d'Athènes) and appear here with boxes drawn for this document. Renders, height fields and depth profiles marked INSCRIBE are made from the 3D models of the INSCRIBE project (ERC, University of Bologna; <https://www.inscribercproject.com/Linear_A.php>), named in each caption with, for renders, the light direction. All images are reproduced here only to document the corrections; none of them goes into the repository.
+**Image credits.** GORILA crops are © École française d'Athènes. Most of the site's own pictures are crops of GORILA plates (© École française d'Athènes) and appear here with boxes drawn for this document. Nine pictures made from the 3D models of the INSCRIBE project (ERC, University of Bologna; <https://www.inscribercproject.com/Linear_A.php>) were taken down on 24 December 2026; their captions stay and say what was seen on the models. All images are reproduced here only to document the corrections; none of them goes into the repository.
 
 **Contents**
 
@@ -134,7 +134,7 @@ The site shows side b of MA 4 as a live entry, `A-JA HIDE+[?] 123 / 160`. GORILA
 
 *GORILA I p. 272 (PDF p. 308), MA 4b photograph (top) and drawing (bottom), numeral half; the site's `MA4b-Inscription.jpg` and `MA4b-Facsimile.jpg` are crops of these. Under the small circle, three dots in a column (30, not 20); in the stippled, damaged units area, two upper and three lower strokes (at least 5, so not 3); under the large circle, six dots (60).* (GORILA I (L. Godart and J.-P. Olivier 1976), © École française d'Athènes)
 
-![INSCRIBE render, MA 4 side b, tens dots](evidence/MA4b/MA4b_INSCRIBE_tens_dots_az90_az270_el35.jpg)
+(Picture taken down on 24 December 2026. Its caption:)
 
 *INSCRIBE 3D model, MA 4 side b, ready-made renders under light 03 (az 90°, el 35°) and light 07 (az 270°, el 35°), turned 180° to GORILA's orientation: three round dot impressions in the tens column under both lights. The unit strokes lie on the spalled join to the right and cannot be counted on the model.* (INSCRIBE 3D model Clay_tablet_MA_4 (INSCRIBE project, ERC, University of Bologna; https://www.inscribercproject.com/Linear_A.php); © École française d'Athènes)
 
@@ -466,7 +466,7 @@ On `PH2-Facsimile`, the box of the numeral `1` after A-SE-TU-\*21F, entry 4 and 
 
 *GORILA I p. 289 (PDF p. 325). Top: copy of line .1 in tablet layout, with a short separate stroke between \*21F and RA. Bottom: normalised transcription .1 A-SE-TU-\*21F 1 and .1-2 RA-O-DI-KI 60.* (L. Godart & J.-P. Olivier, Recueil des inscriptions en linéaire A (GORILA) I (1976), p. 289; © École française d'Athènes)
 
-![INSCRIBE relief of PH 2, line 1, two lights](evidence/PH2-map/PH2_INSCRIBE_az315_az135_master_vs_final.jpg)
+(Picture taken down on 24 December 2026. Its caption:)
 
 *INSCRIBE relief of PH 2, line 1, under raking light from azimuth 315°, elevation 20° (top) and azimuth 135°, elevation 20° (bottom). Facsimile boxes 4 and 5 are projected through the registration fit (score 0.673, about 1 mm accuracy). Left: master (9c81beb), with box 4 on blank surface. Right: proposed, with box 4 on the deep oblique groove.* (INSCRIBE 3D model Clay_tablet_PH_2 (INSCRIBE project, ERC, University of Bologna; https://www.inscribercproject.com/Linear_A.php))
 
@@ -494,7 +494,7 @@ On `KH88-Facsimile`, the numeral 8 on line .3 (entry 11, word 7) is two rows of 
 
 *GORILA V p. 41 (PDF p. 94), KH 88: the hand copy's line .3 has 4 + 4 strokes; the normalised transliteration reads '.2-3 PU-DE 8'.* (L. Godart and J.-P. Olivier, GORILA V (1985), p. 41 (PDF p. 94), from lineara.xyz/papers/GORILA-Vol5.pdf; © École française d'Athènes)
 
-![INSCRIBE relief of KH 88, numeral, two lights](evidence/KH88-map/KH88_INSCRIBE_numeral_az90-el35_az315-el20.jpg)
+(Picture taken down on 24 December 2026. Its caption:)
 
 *INSCRIBE relief of KH 88, numeral on line .3, under raking light from azimuth 90°, elevation 35° (left) and azimuth 315°, elevation 20° (right): eight intact incisions in four columns of two. The red dashes on the right mark the box on master (9c81beb), mapped onto the relief by an approximate registration; the fourth column falls outside it.* (INSCRIBE 3D model Clay_tablet_KH_88 (INSCRIBE project, ERC, University of Bologna; https://www.inscribercproject.com/Linear_A.php), renders enlarged x2)
 
@@ -650,7 +650,7 @@ On the photo `MA6c-Inscription`, the last entry of `items_image_map.js` (`3`, th
 
 *GORILA I p. 276 (PDF p. 312): drawing of MA 6c, right half: the 7 (four strokes over two) in line .1, and the 3 (three strokes) directly below it in line .2, right of the 200 (two circles) and the 30 (three dots). GORILA I p. 277 (PDF p. 313): .1 ]HIDE+B 4[ ] HIDE+[?] 87[ ; .2 ]HIDE+[?] 233[ (the last digit of each dotted as uncertain).* (L. Godart and J.-P. Olivier, GORILA I (1976), pp. 276–277, © École française d'Athènes; rendered from lineara.xyz/papers/GORILA-Vol1.pdf (labels added))
 
-![INSCRIBE relief of MA 6 face c, the 7 and the 3](evidence/MA6c-map/MA6c_INSCRIBE_relief_7_and_3.jpg)
+(Picture taken down on 24 December 2026. Its caption:)
 
 *INSCRIBE relief of MA 6, face c, under two raking lights (azimuth 315°, elevation 20° and azimuth 135°, elevation 20° in the render frame), turned 180° to the drawing's orientation; same area as the photo detail. The grooves of the 7 (top) and two grooves of the 3 (bottom) lie one above the other, as in the drawing.* (INSCRIBE 3D model Clay_tablet_MA_6 (INSCRIBE project, ERC, University of Bologna; https://www.inscribercproject.com/Linear_A.php); render made for this PR (labels added))
 
@@ -870,7 +870,7 @@ On the drawing `KH9-Facsimile`, entry 27 of `items_image_map.js` (word 19, the n
 
 *GORILA III p. 35 (PDF p. 60), transcription of KH 9, line .6, normalised (top) and in layout (bottom): the line ends '\*304 1[' with a dot under the 1, a damaged but read unit numeral before the break.* (L. Godart & J.-P. Olivier, GORILA III, p. 35 (lineara.xyz papers/GORILA-Vol3.pdf, PDF p. 60), rendered at 220 dpi; © École française d'Athènes)
 
-![INSCRIBE relief of KH 9, line .6, four lights](evidence/KH9-map/KH9_INSCRIBE_KH_009_line6_lights3-7-1-9.jpg)
+(Picture taken down on 24 December 2026. Its caption:)
 
 *INSCRIBE relief of KH 9 at the broken edge right of \*304 (end of line .6), under four lights: azimuth 90° and 270° at elevation 35° (top row), azimuth 0° at elevation 35° and azimuth 135° at elevation 20° (bottom row). A short vertical groove runs down from the break edge; its shading reverses between azimuth 90° and 270°, and it almost vanishes under the azimuth 0° light, which runs along it, as a vertical incision does. Yellow corner ticks: the proposed facsimile box mapped into the render by an affine fit to the 25 boxed facsimile signs (median residual 2.3 render px).* (INSCRIBE 3D model Clay_tablet_KH_9 (INSCRIBE project, ERC, University of Bologna; https://www.inscribercproject.com/Linear_A.php); renders made for this PR)
 
@@ -1046,7 +1046,7 @@ All six pictures come from earlier entries of GORILA III. `images/KHWa1017-Inscr
 
 *This PR: the re-cropped PH3a-Facsimile.jpg (361×456, shown 2×). The boxes and explorer areas move by x + 80, and box 7 (green, \*558; 31, 199, 77, 126) encloses the whole sign. The tablet's dotted left edge, the trace at the left of .2 and the traces at the lower left (.4) are now in the picture.* (GORILA I p. 290, © École française d'Athènes, re-cropped from the scan in papers/GORILA-Vol1.pdf; boxes drawn for this document)
 
-![INSCRIBE renders of the sign at the start of PH 3a line .3](evidence/PH3a-drawing/PH3a_INSCRIBE_line3_left_edge_az315el20_az135el20.jpg)
+(Picture taken down on 24 December 2026. Its caption:)
 
 *PH 3a, left end of line .3: the INSCRIBE 3D model Clay_tablet_PH_3 under two low raking lights (az 315°/el 20°; az 135°/el 20°). The sign is incised in full: triangle with a flat base, stem, bowl. Red dashes: the left edge of the master crop. Green: the new box 7. Both lines are approximate, mapped through an image registration, and are not used in the fix.* (INSCRIBE project, ERC, University of Bologna, <https://www.inscribercproject.com/Linear_A.php>; renders and lines made for this document)
 
@@ -1062,15 +1062,15 @@ The site reads HIDE+SA+L 53, as GORILA I p. 273 (PDF p. 309) and Younger do; GOR
 
 *GORILA I p. 273 (PDF p. 309), MA 4a: the normalised line copies the drawing's five dots (2, then a column of 3) and three strokes, and the transliteration reads 53. The page has no apparatus note on this numeral.* (GORILA I, © École française d'Athènes)
 
-![INSCRIBE relief of the MA 4a dot group under six lights](evidence/MA4a/MA4a_INSCRIBE_dot_group_6lights.jpg)
+(Picture taken down on 24 December 2026. Its caption:)
 
 *The same dot group on the INSCRIBE 3D model Clay_tablet_MA_4 under six light directions (az 315° and 135° at el 20°; az 0°, 180°, 90° and 270° at el 35°), 0.1 mm/px, 2×. Five clear round pits in rows of 2+2+1. Blue dashed: the pit at row 2 right that GORILA's drawing omits. Red dashed: GORILA's lowest drawn dot (r4L), at the corner of the break; its intact side keeps a dot-like wall, but with its other half broken away it never shows as a whole round pit.* (INSCRIBE project, ERC, University of Bologna, <https://www.inscribercproject.com/Linear_A.php>; © École française d'Athènes)
 
-![INSCRIBE depth contours of the dot group with GORILA's drawing ink](evidence/MA4a/MA4a_INSCRIBE_depth_contours_drawing_ink.png)
+(Picture taken down on 24 December 2026. Its caption:)
 
 *Height field of the INSCRIBE 3D model Clay_tablet_MA_4: depth below the tablet surface (contours every 0.25 mm), with GORILA's drawing ink (red) warped on through an image registration. r2R (row 2, right) is a round pit with no ink. The ink of the lowest drawn dot (r4L) sits on a rounded lobe at the top edge of the deep broken area, and the lobe's floor is continuous with the break.* (INSCRIBE project, ERC, University of Bologna, <https://www.inscribercproject.com/Linear_A.php>; red ink from lineara.xyz MA4a-Facsimile.jpg, GORILA I p. 272, © École française d'Athènes)
 
-![INSCRIBE depth profiles from the centres of the dots](evidence/MA4a/MA4a_INSCRIBE_wall_profiles.png)
+(Picture taken down on 24 December 2026. Its caption:)
 
 *Depth profiles on the INSCRIBE 3D model Clay_tablet_MA_4, from each pit centre along the three directions in which the r4L spot is still intact (up, up-right, right). Grey: the five clear pits. Red: GORILA's drawn row-4 dot, from its drawn centre; orange: the same, from the centre of a circle fitted to its preserved arc. On this side the spot's wall is as steep and as deep as the dots', but a rounded notch in the edge of a break would give the same profile. In the other directions it opens into the 1.6–2.0 mm deep break.* (INSCRIBE project, ERC, University of Bologna, <https://www.inscribercproject.com/Linear_A.php>; © École française d'Athènes)
 
